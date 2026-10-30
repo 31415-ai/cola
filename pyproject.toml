@@ -1,0 +1,16 @@
+[project]
+name = "cola"
+version = "0.1.0"
+description = "CoLa demo"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "matplotlib>=3.10",
+    "numpy>=2.4.6",
+    "pillow>=12.3.0",
+    "safetensors>=0.6",
+    "torch>=2.12.1",
+    "torchvision>=0.27.1",
+]
+
+[tool.uv]
+package = false
